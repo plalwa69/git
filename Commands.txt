@@ -1,0 +1,127 @@
+PRACTICAL 1: BASIC GIT VERSION CONTROL OPERATIONS
+Aim: Initialize a Git repository and commit changes.
+
+1. Check Git Version
+git --version
+
+2. Set Username
+git config --global user.name "admin123"
+
+3. Set Email
+git config --global user.email "admin@example.com"
+
+4. Create Project Folder
+mkdir project123
+cd project123
+
+5. Initialize Git Repository
+git init
+
+6. Check Repository Status
+git status
+
+7. Add File to Staging Area
+git add app.py
+
+(Add all files)
+git add .
+
+8. Commit Changes
+git commit -m "Initial Commit"
+
+9. View Commit History
+git log
+
+
+
+PRACTICAL 2: BRANCHING, MERGE, PUSH AND PULL
+Aim: Create branches, merge them and connect to GitHub.
+
+1. Create a New Branch
+git branch feature
+
+2. Switch to the Branch
+git checkout feature
+
+3. Add Files
+git add .
+
+4. Commit Changes
+git commit -m "Added feature"
+
+5. Switch Back to Main Branch
+git checkout main
+
+6. Merge Branch with Main
+git merge feature
+
+7. Connect Local Repository to GitHub
+git remote add origin https://github.com/username/repository.git
+
+8. Push Code to GitHub
+git push -u origin main
+
+9. Pull Latest Changes
+git pull origin main
+
+
+
+ADDITIONAL USEFUL GIT COMMANDS
+
+1. View All Configuration Settings
+git config --list
+
+2. Remove Global Username
+git config --global --unset user.name
+
+3. Remove Global Email
+git config --global --unset user.email
+
+
+
+GIT ADD COMMANDS
+
+Add single file
+git add filename.extension
+
+Add all new and modified files
+git add .
+
+Add all changes including deleted files
+git add -A
+
+
+
+GIT COMMIT ADVANCED
+
+Commit all tracked files directly
+git commit -a -m "message"
+
+
+
+BRANCH COMMANDS
+
+List remote branches
+git branch -r
+
+List all branches
+git branch -a
+
+Rename branch
+git branch -m newbranchname
+
+Rename specific branch
+git branch -m oldbranchname newbranchname
+
+Delete branch
+git branch -d branchname
+
+Switch branch (alternative command)
+git switch branchname
+
+
+
+UNDO CHANGES
+
+Restore file to last committed version
+git restore filename
